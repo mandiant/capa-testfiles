@@ -28,7 +28,7 @@
             "sample": "7351f8a40c5450557b24622417fc478d.elf_",
             "freeze": "7351f-elf.frz",
             "explanation": "ELF binary via the viv backend. Exercises the ELF loader plus OS/arch detection for non-PE samples.",
-            "generated_at_commit": "7148b701e698cfc81f9455a57c201628de72a738"
+            "generated_at_commit": "e44ff4c60358e938f796b23b3f0f6f107688e241"
         },
         {
             "name": "1c444-dotnet",
