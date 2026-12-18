@@ -43,7 +43,7 @@
             "freeze": "mimikatz-exe-ida.frz",
             "backend": "ida",
             "explanation": "Mimikatz via idalib. Exercises the IDA backend against the same sample as mimikatz-exe (viv), enabling cross-backend comparison.",
-            "generated_at_commit": "dfb34f06a0826c2445a1618530d0f83566b72f7f"
+            "generated_at_commit": "4ce4cbd14379fc5f8ec68a816cb3254724c9858c"
         }
     ]
 }
